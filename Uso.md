@@ -1,0 +1,1 @@
+# ¡Hola! Aquí encontrarás información sobre como utilizar esta aplicación.
